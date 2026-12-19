@@ -34,9 +34,9 @@ Tecnologias e ferramentas que utilizo no dia a dia para desenvolver, documentar 
 
 ---
 
-## Projeto em Destaque
+## Projeto em Destaque <!-- [OPM — Ouvidoria de Proteção a Menores](https://github.com/matheuspalma-dev/opm-api) -->
 
-### [OPM — Ouvidoria de Proteção a Menores](https://github.com/matheuspalma-dev/opm-api)
+### OPM — Ouvidoria de Proteção a Menores *(repo privado — release `v1.0.0` em 04/01)*
 > **Stack:** `Java` • `Spring Boot` • `Spring Security` • `JWT` • `PostgreSQL` • `Docker`
 
 API em desenvolvimento ativo projetada para atender a **rede municipal de ensino** da minha cidade, funcionando como um canal de denúncias 100% anônimas de bullying e cyberbullying nas escolas, com painel de gestão e acompanhamento individualizado para cada ocorrência.
